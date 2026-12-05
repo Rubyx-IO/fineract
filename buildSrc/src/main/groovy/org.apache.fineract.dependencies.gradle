@@ -59,7 +59,7 @@ dependencyManagement {
         dependency 'org.codehaus.janino:janino:3.1.12'
 
         dependency 'org.eclipse.persistence:org.eclipse.persistence.jpa:5.0.2'
-        dependency 'com.google.guava:guava:33.6.0-jre'
+        dependency 'com.google.guava:guava:33.8.0-jre'
         dependency 'com.google.code.gson:gson:2.14.0'
         dependency 'com.google.googlejavaformat:google-java-format:1.35.0'
         dependency 'org.apache.commons:commons-collections4:4.5.0'
@@ -191,7 +191,7 @@ dependencyManagement {
             exclude 'io.swagger.core.v3:swagger-core'
         }
 
-        dependency ('org.apache.activemq:activemq-client:6.2.5') {
+        dependency ('org.apache.activemq:activemq-client:6.2.10') {
             exclude 'javax.annotation:javax.annotation-api'
         }
 
